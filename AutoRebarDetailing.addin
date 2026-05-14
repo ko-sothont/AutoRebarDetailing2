@@ -1,0 +1,14 @@
+<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>AutoRebarDetailing</Name>
+        <Assembly>AutoRebarDetailing\AutoRebarDetailing.dll</Assembly>
+        <AddInId>403FDCCD-E58F-496B-8F92-59635DAD8F30</AddInId>
+        <FullClassName>AutoRebarDetailing.Application</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription></VendorDescription>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>False</UseRevitContext>
+        <ContextName>AutoRebarDetailing</ContextName>
+    </ManifestSettings>
+</RevitAddIns>
